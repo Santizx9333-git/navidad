@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d3b2a">
+  <meta name="description" content="Un calendario de adviento lleno de pequeñas sorpresas y mucho amor.">
+  <title>Nuestro calendario de Navidad</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="lights" id="lights" aria-hidden="true"></div>
+  <main>
+    <p class="eyebrow">Una sorpresa para cada día</p>
+    <h1 id="titulo">Para vo, mi vida</h1>
+    <p class="sub" id="sub"></p>
+    <div class="ornament" aria-hidden="true">❄</div>
+    <div class="grid" id="grid" aria-label="Calendario de diciembre"></div>
+    <div class="foot">Feliz Navidad <span class="heart" aria-hidden="true">♥</span></div>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="ov-n">
+    <div class="card">
+      <div class="n" id="ov-n"></div>
+      <div class="t">de diciembre</div>
+      <p id="ov-msg"></p>
+      <div id="ov-media"></div>
+      <button class="close" id="ov-close" type="button">Cerrar</button>
+    </div>
+  </div>
+</body>
+</html>

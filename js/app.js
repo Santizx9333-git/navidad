@@ -4,7 +4,7 @@ const ANIO = 2026;
 const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar saltos de línea con \n)
  1: {
   texto: "Primero de diciembre amor, espero que la pases muy lindo este ultimo mes del año. Falta poco para vernos y ya no aguanto las ganas de verte, te amo <3.\nQue el año proximo sea de total felicidad para nosotros y sigamos siendo nosotros, amandonos como sabemos y sigamos compartiendo tan lindos momentos.\nSiempre me acuerdo de cuando nos dimos ese primer beso y mi vida cambio.\nSoy realmente aortunado de tenerte mi amor, gracias por cambiar mi vida y hacela un millon de veces mejooor <3 Te amo con todo mi ser y siempre vas a ser mi MAMOR",
-  audio: ""
+  audio: "media/dia1.mp3"
 },
  2:{
   texto: "Hola mi amor, quiero que sepas que siempre voy a estar para vo, en las buenas y en las malas. Odio la distancia pero te amo a vos y eso es lo mas importante. Escucha el temita: ",

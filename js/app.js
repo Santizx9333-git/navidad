@@ -60,9 +60,16 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
   texto: "Cuando estamos lejos me gusta recordar los lindos recuerdos de nosotros que vivimos y hasta cuando escucho musica te dedico canciones que aunque no sean de tu gusto me hacen acordar mucho a vo\nA lo nuestro\nEstas en mi mente todo el tiempo",
   audio: "media/dia28.mp3"
  },
- 29:"",
- 30:"",
- 31:""
+ 29:"Aprendi tantas cosas con vos, que te considero totalmente parte de mi y me siento totalmente dependiente de vos\nEsto lo estoy escribiendo 30/11 mientras me decis que odias la distancia y que por eso queres terminar\nCon lagrimas en los ojos intento convencerte de que no lo hagamos, nosotros podemos contra todo\nCuando leas esto recorda: Te amé ayer, hoy y mañana, para siempre y por siempre.\nNunca te rindas con lo nuestro amor, te amo con mi vida y me pone realmente mal que pienses en la idea de terminar.\nTE AMO<3",
+ 30:{
+  texto: "30 de diciembre mi amor ya se va acabando el año y este calendario que tantas ganas tenia de hacerte y que lo sigas jsjs.\nCreo que la unica frase que me sale decir en este momento es la que más repetí en el calendario:\nTe Amo\nSiempre es duro \"discutir\" y siempre la paso mal cuando pasa.\nNunca te mentí cuando te dije que sin vos no soy nada\nHoy mientras escribo esto, estoy un poco desanimado, pero estoy totalmente convencido que voy a estar ahi con vos mientras lees esto y la voy a estar pasando muy feliz porque voy a estar a tu lado\nSi me tenes cerca mientras lees esto o cuando te acuerdes, dame un abrazo porfas lo necesito. Te amo<3",
+  audio: "media/dia30.mp3"
+ },
+ 31:{
+  texto: "Ultimo dia del año amooor, un año en el que hubo distancia, días buenos, días malos, días de todo tipo, pero siempre pude hablar con vo y hacerme sentir seguro.\nEste año tambien te pude ver, dormir con vos, salir con vo, ESTAR CON VO. Siempre voy a considerar que un año es muy bueno si te tengo a vos y te puedo ver <3\nGracias por acompañarme este año que dentro de tantas cosas vos fuiste siempre la mas importante.\nEspero venga un año hermoso juntos <3\nMuy feliz año nuevo y si me permitis, quiero vivirlo 100% con vo, te amo muchisimo mi vida",
+  imagen: "media/foto31.jpg",
+  audio: "media/dia31.mp3"
+ }
 };
 
 const $ = id => document.getElementById(id);

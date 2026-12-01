@@ -256,3 +256,17 @@ document.addEventListener("visibilitychange",()=>{
   if (document.hidden) cancelAnimationFrame(raf);
   else if (!reduceMotion) loop();
 });
+
+
+/* 🎄 Árbol decorable: guarda los adornos localmente en este navegador */
+(() => {
+  const tree=document.getElementById("tree"), layer=document.getElementById("tree-decorations"), choices=[...document.querySelectorAll(".ornament-choice")], undo=document.getElementById("tree-undo"), clear=document.getElementById("tree-clear"), note=document.getElementById("tree-note");
+  if(!tree||!layer)return; const KEY="cal-arbol-adornos-v1";let selected="🔴",ornaments=[];
+  try{ornaments=JSON.parse(localStorage.getItem(KEY)||"[]");if(!Array.isArray(ornaments))ornaments=[];}catch(_){ornaments=[];}
+  const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify(ornaments));}catch(_){}};
+  function render(){layer.replaceChildren();ornaments.forEach((o,i)=>{const span=document.createElement("span");span.className="tree-decoration";span.textContent=o.emoji;span.style.left=o.x+"%";span.style.top=o.y+"%";span.style.animationDelay=(i*.025)+"s";span.title="Adorno";layer.appendChild(span);});undo.disabled=!ornaments.length;note.textContent=ornaments.length===0?"Elegí un adorno y colocá el primero ♡":`${ornaments.length} ${ornaments.length===1?"adornito":"adornitos"} en nuestro árbol ♡`;}
+  choices.forEach(btn=>btn.addEventListener("click",()=>{selected=btn.dataset.ornament;choices.forEach(b=>b.classList.toggle("selected",b===btn));note.textContent=`Elegiste ${selected}. Tocá el árbol para colocarlo ♡`;}));
+  function place(e){const rect=tree.getBoundingClientRect(),x=Math.max(12,Math.min(88,((e.clientX-rect.left)/rect.width)*100)),y=Math.max(16,Math.min(79,((e.clientY-rect.top)/rect.height)*100));ornaments.push({emoji:selected,x,y});persist();render();}
+  tree.addEventListener("click",place);tree.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();const r=tree.getBoundingClientRect();place({clientX:r.left+r.width*.5,clientY:r.top+r.height*.5});}});
+  undo.addEventListener("click",()=>{ornaments.pop();persist();render();});clear.addEventListener("click",()=>{if(!ornaments.length)return;ornaments=[];persist();render();note.textContent="Empezamos de nuevo; todavía hay muchos adornitos ♡";});render();
+})();

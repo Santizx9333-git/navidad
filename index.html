@@ -19,6 +19,41 @@
     <p class="sub" id="sub"></p>
     <div class="ornament" aria-hidden="true">❄</div>
     <div class="grid" id="grid" aria-label="Calendario de diciembre"></div>
+    <section class="tree-section" aria-labelledby="tree-title">
+      <p class="tree-eyebrow">Un rinconcito para nosotros</p>
+      <h2 id="tree-title">Nuestro arbolito <span aria-hidden="true">♡</span></h2>
+      <p class="tree-intro">Elegí un adorno y tocá el árbol para colocarlo donde más te guste.</p>
+      <div class="tree-wrap" id="tree-wrap">
+        <div class="tree-glow" aria-hidden="true"></div>
+        <div class="tree" id="tree" role="button" tabindex="0" aria-label="Tocá el árbol para colocar el adorno seleccionado">
+          <svg class="tree-art" viewBox="0 0 300 390" aria-hidden="true">
+            <ellipse cx="150" cy="365" rx="100" ry="16" fill="#041a12" opacity=".5"/>
+            <path d="M150 25 L70 145 Q90 138 105 147 L42 225 Q72 214 92 228 L22 315 Q82 296 150 325 Q218 296 278 315 L208 228 Q228 214 258 225 L195 147 Q210 138 230 145 Z" fill="#0c5037" stroke="#2d805a" stroke-width="3"/>
+            <path d="M150 50 L93 143 L119 141 L65 220 L112 211 L45 303 Q150 275 255 303 L188 211 L235 220 L181 141 L207 143 Z" fill="#176344" opacity=".7"/>
+            <path d="M150 90 L110 155 L126 153 L83 220 L125 210 L75 284 Q150 260 225 284 L175 210 L217 220 L174 153 L190 155 Z" fill="#1b7650" opacity=".45"/>
+            <rect x="132" y="315" width="36" height="48" rx="5" fill="#895b38" stroke="#c49b62" stroke-width="2"/>
+            <path d="M150 25 L156 40 L173 40 L160 51 L165 67 L150 57 L135 67 L140 51 L127 40 L144 40 Z" fill="#f2d28b" stroke="#fff2cc" stroke-width="2"/>
+            <g class="tree-lights" fill="#f2d28b"><circle cx="104" cy="164" r="4"/><circle cx="190" cy="176" r="4"/><circle cx="77" cy="248" r="4"/><circle cx="222" cy="251" r="4"/><circle cx="145" cy="208" r="4"/><circle cx="168" cy="285" r="4"/><circle cx="111" cy="288" r="4"/></g>
+          </svg>
+          <div id="tree-decorations" class="tree-decorations" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="decorator" id="decorator" aria-label="Adornos disponibles">
+        <button type="button" class="ornament-choice selected" data-ornament="🔴" aria-label="Bola roja">🔴</button>
+        <button type="button" class="ornament-choice" data-ornament="🟡" aria-label="Bola dorada">🟡</button>
+        <button type="button" class="ornament-choice" data-ornament="💚" aria-label="Corazón verde">💚</button>
+        <button type="button" class="ornament-choice" data-ornament="🎀" aria-label="Moño">🎀</button>
+        <button type="button" class="ornament-choice" data-ornament="🔔" aria-label="Campana">🔔</button>
+        <button type="button" class="ornament-choice" data-ornament="🍬" aria-label="Caramelo">🍬</button>
+        <button type="button" class="ornament-choice" data-ornament="⭐" aria-label="Estrella">⭐</button>
+        <button type="button" class="ornament-choice" data-ornament="🤍" aria-label="Corazón blanco">🤍</button>
+      </div>
+      <div class="tree-actions">
+        <button type="button" id="tree-undo" class="tree-action" disabled>↶ Deshacer</button>
+        <button type="button" id="tree-clear" class="tree-action secondary">Limpiar árbol</button>
+      </div>
+      <p class="tree-note" id="tree-note" role="status" aria-live="polite">Elegí un adorno y colocá el primero ♡</p>
+    </section>
     <div class="foot">Feliz Navidad <span class="heart" aria-hidden="true">♥</span></div>
   </main>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

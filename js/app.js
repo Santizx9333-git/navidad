@@ -7,7 +7,7 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
   audio: "media/dia1.mp3"
 },
  2:{
-  texto: "Hola mi amor, quiero que sepas que siempre voy a estar para vo, en las buenas y en las malas. Odio la distancia pero te amo a vos y eso es lo mas importante. Escucha el temita: ",
+  texto: "Hola mi amor, quiero que sepas que siempre voy a estar para vo, en las buenas y en las malas. Odio la distancia pero te amo a vos y eso es lo mas importante. Te amo, en todos los idiomas y partes del mundo. Sos todo lo que busco y mucho más <3\nEscucha el temita: ",
   audio: "media/dia2.mp3"
  },
  3:"Ya te quiero ver amor, no soporto mas tenerte lejos :( espero que pase rapido este tiempo asi poder verte otra vez. Te amo y extraño mucho",

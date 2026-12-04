@@ -14,7 +14,7 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
    texto: "Ya te quiero ver amor, no soporto mas tenerte lejos :( espero que pase rapidito este tiempo asi poder verte otra vez. Te amo y extraño mucho\nTe debo un healdito cuando vaya jsjsjs de cholatem",
    audio: "media/dia3.mp3"
   },
- 4:"AMOOOOOR ¿Como estás? te amu y extraño faltan 18 dias para vernos. No te veo todos los días, pero te pienso siempre",
+ 4:"AMOOOOOR ¿Como estás? te amu y extraño  muchoo faltan 18 dias para vernos. No te veo todos los días, pero todos los dias te siento a mi lado. Siempre estas ahi para hablar conmigo mi amor, te lo agradezco de corazón <3\nSi supieras que hay veces que se me ponen llorosos los ojos y se me quiebra la garganta por pensarte, exrañandote.\nPronto nos vamos a ver mi amor. Te amu <3",
  5:"Entre todo lo malo que habia en mi vida apareciste vo y todo el desorden se calmó, el dolor dejó de doler y todo empezó a tener sentido en mi vida <3",
  6:"Mi lugar favorito siempre va a ser donde vos estes amor, te quiero al lado mio siempre mi vida. Para toda la vida",
  7:"Estoy enamorado hasta de las letras de tu nombre, tus ojos, tu risa, tu voz. No puedo ofrecerte mucho yo, pero gracias por tambien escogerme mi amors",

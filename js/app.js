@@ -14,7 +14,10 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
    texto: "Ya te quiero ver amor, no soporto mas tenerte lejos :( espero que pase rapidito este tiempo asi poder verte otra vez. Te amo y extraño mucho\nTe debo un healdito cuando vaya jsjsjs de cholatem",
    audio: "media/dia3.mp3"
   },
- 4:"AMOOOOOR ¿Como estás? te amu y extraño  muchoo faltan 18 dias para vernos. No te veo todos los días, pero todos los dias te siento a mi lado. Siempre estas ahi para hablar conmigo mi amor, te lo agradezco de corazón <3\nSi supieras que hay veces que se me ponen llorosos los ojos y se me quiebra la garganta por pensarte, exrañandote.\nPronto nos vamos a ver mi amor. Te amu <3",
+ 4:{
+  texto: "AMOOOOOR ¿Como estás? te amu y extraño  muchoo faltan 18 dias para vernos. No te veo todos los días, pero todos los dias te siento a mi lado. Siempre estas ahi para hablar conmigo mi amor, te lo agradezco de corazón <3\nSi supieras que hay veces que se me ponen llorosos los ojos y se me quiebra la garganta por pensarte, exrañandote.\nPronto nos vamos a ver mi amor. Te amu <3",
+  imagen: "media/foto4.jpg"
+ },
  5:"Entre todo lo malo que habia en mi vida apareciste vo y todo el desorden se calmó, el dolor dejó de doler y todo empezó a tener sentido en mi vida <3",
  6:"Mi lugar favorito siempre va a ser donde vos estes amor, te quiero al lado mio siempre mi vida. Para toda la vida",
  7:"Estoy enamorado hasta de las letras de tu nombre, tus ojos, tu risa, tu voz. No puedo ofrecerte mucho yo, pero gracias por tambien escogerme mi amors",
@@ -23,7 +26,7 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
  10:"Seremos jovenes todavia, pero yo ya me decidí que vos seas la mujer de mi vida y con la que quiero pasar el resto de mi existencia",
  11:"Me encanta todo de vo, tu humor, risa, pelo, caracter, cuerpo, tus besos, tus abrazos, tu forma de hablar. Todo me encanta <3",
  12:"10 días para vernos amor espero que la alrma de tu celu siga contando jsjs, ya te quiero ver y mimir juntitos. Esperame porfas",
- 13:"Seguro reconoces estra frase:\n \"Ahora ya no necesito de una galaxia porque encuentro un universo entero en vos\"",
+ 13:"Seguro reconoces estra frase:\n\"Ahora ya no necesito de una galaxia porque encuentro un universo entero en vos\"",
  14:"Te amo, espero estes disfrutando de estas frases que te dedico jsjsjs. Mandame foto de lo que tes haciendo cuando leas estoom",
  15:"Mitad de mes yam amor, como la estas pasando? Yo contando los dias para verte que por cierto ya falta una semanaaaaaa, me mata la ansiedad de verte amoooooooooooor",
  16:{

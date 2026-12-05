@@ -18,7 +18,10 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
   texto: "AMOOOOOR ¿Como estás? te amu y extraño  muchoo faltan 18 dias para vernos. No te veo todos los días, pero todos los dias te siento a mi lado. Siempre estas ahi para hablar conmigo mi amor, te lo agradezco de corazón <3\nSi supieras que hay veces que se me ponen llorosos los ojos y se me quiebra la garganta por pensarte, exrañandote.\nPronto nos vamos a ver mi amor. Te amu <3",
   imagen: "media/foto4.jpg"
  },
- 5:"Entre todo lo malo que habia en mi vida apareciste vo y todo el desorden se calmó, el dolor dejó de doler y todo empezó a tener sentido en mi vida <3. Hay cosas que uno no quiere escuchar y se niega a aceptar. Mi amor, estoy haciendo todo lo que puedo para vernos de nuevo, porque de verdad te amoo con mi alma y todo mi ser, sos mis motivos para mantener la calma y sos mis ganas de seguir adelante. Muero por abrazarte, besarte y creo que cuando estemos de frente no voy a poder contener mis lagrima despues de tanto que nos pasa por encima. Por favor, seguí siendo ese motorcito que me empuja a ser mejor cada día mamors <3 te amo corazón",
+ 5:{
+  texto: "Entre todo lo malo que habia en mi vida apareciste vo y todo el desorden se calmó, el dolor dejó de doler y todo empezó a tener sentido en mi vida <3. Hay cosas que uno no quiere escuchar y se niega a aceptar. Mi amor, estoy haciendo todo lo que puedo para vernos de nuevo, porque de verdad te amoo con mi alma y todo mi ser, sos mis motivos para mantener la calma y sos mis ganas de seguir adelante. Muero por abrazarte, besarte y creo que cuando estemos de frente no voy a poder contener mis lagrima despues de tanto que nos pasa por encima. Por favor, seguí siendo ese motorcito que me empuja a ser mejor cada día mamors <3 te amo corazón",
+  audio: "media/dia5.mp3"
+ },
  6:"Mi lugar favorito siempre va a ser donde vos estes amor, te quiero al lado mio siempre mi vida. Para toda la vida",
  7:"Estoy enamorado hasta de las letras de tu nombre, tus ojos, tu risa, tu voz. No puedo ofrecerte mucho yo, pero gracias por tambien escogerme mi amors",
  8:"Dia de armar el arbolitoooo, mandame fotom de como es el tuyo cuando leas esto jsjs",

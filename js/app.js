@@ -22,7 +22,7 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
   texto: "Entre todo lo malo que habia en mi vida apareciste vo y todo el desorden se calmó, el dolor dejó de doler y todo empezó a tener sentido en mi vida <3. Hay cosas que uno no quiere escuchar y se niega a aceptar. Mi amor, estoy haciendo todo lo que puedo para vernos de nuevo, porque de verdad te amoo con mi alma y todo mi ser, sos mis motivos para mantener la calma y sos mis ganas de seguir adelante. Muero por abrazarte, besarte y creo que cuando estemos de frente no voy a poder contener mis lagrima despues de tanto que nos pasa por encima. Por favor, seguí siendo ese motorcito que me empuja a ser mejor cada día mamors <3 te amo corazón",
   audio: "media/dia5.mp3"
  },
- 6:"Mi lugar favorito siempre va a ser donde vos estes amor, te quiero al lado mio siempre mi vida. Para toda la vida",
+ 6:"Mi lugar favorito siempre va a ser donde vos estes amor, te quiero al lado mio siempre mi vida. Para toda la vida, amo todo de vos y gracias por vos amarme a mii. Si algún día me faltaras vos no sabría que hacer, te amo por bancarme siempre y tener un corazón enorme mi amor, sos todo lo que está bien <3 Te amu mi vida, sos mi cielo y mi mundo",
  7:"Estoy enamorado hasta de las letras de tu nombre, tus ojos, tu risa, tu voz. No puedo ofrecerte mucho yo, pero gracias por tambien escogerme mi amors",
  8:"Dia de armar el arbolitoooo, mandame fotom de como es el tuyo cuando leas esto jsjs",
  9:"Avces abro la galeria de mi celular para ver fotos nuestras y hay veces que solo le sonrio al celular y otras en las que se me aguán los ojos recordando lindos momentos y extrañandote",

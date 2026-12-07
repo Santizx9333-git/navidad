@@ -98,6 +98,20 @@ h1{font-family:var(--script);font-weight:400;font-size:clamp(3.1rem,10vw,5.1rem)
 @media(max-width:360px){main{width:calc(100% - 14px);padding-inline:10px}.grid{gap:6px}.day{border-radius:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
+.contador-container {
+    color: #f2d28b;
+    text-align: center;
+    text-shadow: 0 0 15px rgba(242,210,139,.3);
+}
+
+.contador-container h2 {
+    font-family: var(--script);
+    font-size: clamp(1.5rem, 5vw, 1.9rem);
+    text-shadow: 0 0 15px rgba(242,210,139,.3);
+    color: #f2d28b;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
 
 /* =====================================
    📸 FOTOGRAFÍAS TIPO POLAROID
@@ -374,3 +388,4 @@ h1{font-family:var(--script);font-weight:400;font-size:clamp(3.1rem,10vw,5.1rem)
 .decorator{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:9px;margin:4px auto 12px;max-width:360px}.ornament-choice{display:grid;place-items:center;width:45px;height:45px;border-radius:14px;border:1px solid rgba(242,210,139,.24);background:rgba(12,54,39,.8);font-size:1.35rem;cursor:pointer;transition:transform .2s,border-color .2s,background .2s;box-shadow:0 4px 10px rgba(0,0,0,.16)}.ornament-choice:hover{transform:translateY(-3px)}.ornament-choice.selected{border-color:var(--gold);background:rgba(242,210,139,.16);box-shadow:0 0 0 2px rgba(242,210,139,.12),0 0 16px rgba(242,210,139,.12);transform:scale(1.06)}
 .tree-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:9px}.tree-action{border:1px solid rgba(242,210,139,.5);border-radius:24px;padding:9px 15px;background:linear-gradient(135deg,var(--pine2),var(--pine));color:var(--cream);font:600 .82rem var(--sans);cursor:pointer;transition:transform .2s,opacity .2s}.tree-action:hover:not(:disabled){transform:translateY(-2px)}.tree-action:disabled{opacity:.35;cursor:not-allowed}.tree-action.secondary{background:rgba(3,24,17,.5)}.tree-note{min-height:1.4em;margin:13px 0 0;color:var(--gold);font-size:.78rem;opacity:.85}
 @media(max-width:480px){.tree-section{margin-top:28px;padding:20px 10px 18px}.ornament-choice{width:42px;height:42px}}@media(prefers-reduced-motion:reduce){.tree-decoration,.tree-lights circle{animation:none!important}.tree-decoration{transform:translate(-50%,-50%) scale(1);opacity:1}}
+

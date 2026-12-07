@@ -280,3 +280,34 @@ document.addEventListener("visibilitychange",()=>{
   tree.addEventListener("click",place);tree.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();const r=tree.getBoundingClientRect();place({clientX:r.left+r.width*.5,clientY:r.top+r.height*.5});}});
   undo.addEventListener("click",()=>{ornaments.pop();persist();render();});clear.addEventListener("click",()=>{if(!ornaments.length)return;ornaments=[];persist();render();note.textContent="Empezamos de nuevo; todavía hay muchos adornitos ♡";});render();
 })();
+
+
+// Fecha objetivo: 22 de diciembre de 2026
+const fechaObjetivo = new Date("2026-12-22T00:00:00");
+
+function actualizarCuenta() {
+    const ahora = new Date();
+    const diferencia = fechaObjetivo - ahora;
+
+    const elemento = document.getElementById("cuenta");
+
+    if (diferencia <= 0) {
+        elemento.textContent = "¡Llegó el día! ❤️";
+        return;
+    }
+
+    const dias = Math.floor(diferencia / 86400000);
+    const horas = Math.floor((diferencia / 3600000) % 24);
+    const minutos = Math.floor((diferencia / 60000) % 60);
+    const segundos = Math.floor((diferencia / 1000) % 60);
+
+    elemento.innerHTML = `
+        <span>${dias} días</span>
+        <span>${horas} horas</span>
+        <span>${minutos} minutos</span>
+        <span>${segundos} segundos</span>
+    `;
+}
+
+actualizarCuenta();
+setInterval(actualizarCuenta, 1000);

@@ -24,8 +24,6 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
  },
  6:"Mi lugar favorito siempre va a ser donde vos estes amor, te quiero al lado mio siempre mi vida. Para toda la vida",
  7:"Holam, Estoy enamorado de hasta las letras de tu nombre, tus ojos, tu risa, tu voz. No puedo ofrecerte mucho yo, pero gracias por tambien escogerme mi mamors, me haces el hombre más feliz del mundo jsjs <3 ",
- 6:"Mi lugar favorito siempre va a ser donde vos estes amor, te quiero al lado mio siempre mi vida. Para toda la vida, amo todo de vos y gracias por vos amarme a mii. Si algún día me faltaras vos no sabría que hacer, te amo por bancarme siempre y tener un corazón enorme mi amor, sos todo lo que está bien <3 Te amu mi vida, sos mi cielo y mi mundo",
- 7:"Estoy enamorado hasta de las letras de tu nombre, tus ojos, tu risa, tu voz. No puedo ofrecerte mucho yo, pero gracias por tambien escogerme mi amors",
  8:"Dia de armar el arbolitoooo, mandame fotom de como es el tuyo cuando leas esto jsjs",
  9:"Avces abro la galeria de mi celular para ver fotos nuestras y hay veces que solo le sonrio al celular y otras en las que se me aguán los ojos recordando lindos momentos y extrañandote",
  10:"Seremos jovenes todavia, pero yo ya me decidí que vos seas la mujer de mi vida y con la que quiero pasar el resto de mi existencia",

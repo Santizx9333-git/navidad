@@ -28,8 +28,11 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
   texto: "Feriadom y dia de armar el arbolito mamors jsjs, si arman uno mandame fotom, yo nu tengo JASJAJS, sueño con algun dia armemos nuestro arbolito en nuestra casam <3 con la familia que vamos a crear, te amu muchom mamors falta pocom jsjs",
   audio: "media/dia8.mp3"
  },
- 9:"Avces abro la galeria de mi celular para ver fotitos nuestras y hay veces que solo le sonrio al celular y otras en las que se me aguán los ojos recordando lindos momentos y extrañandote mi amors, esta distancia me hace extrañarte tanto que aveces me hace llorar ",
- 10:"Seremos jovenes todavia, pero yo ya me decidí que vos seas la mujer de mi vida y con la que quiero pasar el resto de mi existencia",
+ 9:"Avces abro la galeria de mi celular para ver fotitos nuestras y hay veces que solo le sonrio al celular y otras en las que se me aguán los ojos recordando lindos momentos y extrañandote mi amors, esta distancia me hace extrañarte tanto que aveces me hace llorar :(",
+ 10:{
+  texto: "Seremos jovenes todavia, pero yo ya me decidí que vos seas la mujer de mi vida y con la que quiero pasar el resto de mi existencia, cada día te pienso y extraño mucho. Habre cometido muchos errores en mi vida, pero vos me haces olvidar de todos ellos y de todo lo malo mi amor.\nQuiero que me acompañes en este largo viaje que se llama vida y pasarlo a tu lado.\nVos me haces mejor persona y muy feliz <3 por eso te amo muchooooo",
+  audio: "media/dia10.mp3"
+ },
  11:"Me encanta todo de vo, tu humor, risa, pelo, caracter, cuerpo, tus besos, tus abrazos, tu forma de hablar. Todo me encanta <3",
  12:"10 días para vernos amor espero que la alrma de tu celu siga contando jsjs, ya te quiero ver y mimir juntitos. Esperame porfas",
  13:"Seguro reconoces estra frase:\n\"Ahora ya no necesito de una galaxia porque encuentro un universo entero en vos\"",

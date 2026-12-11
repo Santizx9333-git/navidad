@@ -33,7 +33,7 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
   texto: "Seremos jovenes todavia, pero yo ya me decidí que vos seas la mujer de mi vida y con la que quiero pasar el resto de mi existencia, cada día te pienso y extraño mucho. Habre cometido muchos errores en mi vida, pero vos me haces olvidar de todos ellos y de todo lo malo mi amor.\nQuiero que me acompañes en este largo viaje que se llama vida y pasarlo a tu lado.\nVos me haces mejor persona y muy feliz <3 por eso te amo muchooooo",
   audio: "media/dia10.mp3"
  },
- 11:"Me encanta todo de vo, tu humor, risa, pelo, caracter, cuerpo, tus besos, tus abrazos, tu forma de hablar. Todo me encanta <3",
+ 11:"Me encanta todo de vo, tu humor, risa, pelo, caracter, cuerpo, tus besos, tus abrazos, tu forma de hablar. Todo de vos me encanta <3.\nTantos momentos lindos vividos a tu lado, no cambiaria ninguno de ellos por nada, vos lo sos todo en mi vida <3",
  12:"10 días para vernos amor espero que la alrma de tu celu siga contando jsjs, ya te quiero ver y mimir juntitos. Esperame porfas",
  13:"Seguro reconoces estra frase:\n\"Ahora ya no necesito de una galaxia porque encuentro un universo entero en vos\"",
  14:"Te amo, espero estes disfrutando de estas frases que te dedico jsjsjs. Mandame foto de lo que tes haciendo cuando leas estoom",
@@ -289,7 +289,7 @@ document.addEventListener("visibilitychange",()=>{
 
 
 // Fecha objetivo: 22 de diciembre de 2026
-const fechaObjetivo = new Date("2026-12-22T00:00:00");
+const fechaObjetivo = new Date("2026-12-12T00:00:00");
 
 function actualizarCuenta() {
     const ahora = new Date();
@@ -298,7 +298,7 @@ function actualizarCuenta() {
     const elemento = document.getElementById("cuenta");
 
     if (diferencia <= 0) {
-        elemento.textContent = "¡Llegó el día! ❤️";
+        elemento.textContent = "¡ES HOOOOOOOOY! ❤️";
         return;
     }
 

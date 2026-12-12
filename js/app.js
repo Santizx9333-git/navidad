@@ -34,7 +34,7 @@ const MENSAJES = {         // escribe tu mensaje para cada día (puedes usar sal
   audio: "media/dia10.mp3"
  },
  11:"Me encanta todo de vo, tu humor, risa, pelo, caracter, cuerpo, tus besos, tus abrazos, tu forma de hablar. Todo de vos me encanta <3.\nTantos momentos lindos vividos a tu lado, no cambiaria ninguno de ellos por nada, vos lo sos todo en mi vida <3",
- 12:"10 días para vernos amor espero que la alrma de tu celu siga contando jsjs, ya te quiero ver y mimir juntitos. Esperame porfas",
+ 12:"Este mensaje originalmente decia que faltaban 10 dias para vernos jsjsjs. Pero ahoram, HOY NOS VEMOOOOOS DE NUEVOOOOOO AMOORRRR <3\nTe espero con ansias mi vida, te extrañe muchom, nos vemos hoy, tee",
  13:"Seguro reconoces estra frase:\n\"Ahora ya no necesito de una galaxia porque encuentro un universo entero en vos\"",
  14:"Te amo, espero estes disfrutando de estas frases que te dedico jsjsjs. Mandame foto de lo que tes haciendo cuando leas estoom",
  15:"Mitad de mes yam amor, como la estas pasando? Yo contando los dias para verte que por cierto ya falta una semanaaaaaa, me mata la ansiedad de verte amoooooooooooor",
@@ -288,7 +288,7 @@ document.addEventListener("visibilitychange",()=>{
 })();
 
 
-// Fecha objetivo: 22 de diciembre de 2026
+// Fecha objetivo: 12 de diciembre de 2026
 const fechaObjetivo = new Date("2026-12-12T00:00:00");
 
 function actualizarCuenta() {
